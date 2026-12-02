@@ -1,0 +1,155 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        background: linear-gradient(to right, #232526, #414345);
+        color: whitesmoke;
+      }
+
+      .flip-card {
+        width: 200px;
+        height: 150px;
+        border: 2px solid whitesmoke;
+        margin: auto 50px;
+      }
+      .flip-card-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        transform-style: preserve-3d;
+        transition: 0.6s;
+      }
+      .flip-card:hover .flip-card-inner {
+        transform: rotateY(180deg);
+      }
+      .flip-card-front,
+      .flip-card-back {
+        text-align: center;
+        position: absolute;
+        width: 100%;
+        backface-visibility: hidden;
+      }
+
+      .flip-card-front {
+        padding-top: 14px;
+      }
+
+      .flip-card-back {
+        transform: rotateY(180deg);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+      }
+
+      nav {
+        text-align: center;
+        margin-bottom: 50px;
+      }
+
+      nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      nav ul li {
+        margin: 10px;
+        font-size: 20px;
+        display: inline-block;
+        align-content: center;
+      }
+
+      nav a {
+        padding: 6px;
+        margin: 3px;
+        border: 2px solid whitesmoke;
+        background-color: dimgray;
+        border-radius: 4px;
+        text-decoration: none;
+        color: whitesmoke;
+        transition: 0.3s;
+      }
+
+      nav a:hover,
+      nav a:focus {
+        background-color: whitesmoke;
+        color: black;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+
+      h1 {
+        text-align: center;
+      }
+
+      #header-div {
+        width: 100%;
+        height: 200px;
+        align-content: center;
+      }
+
+      #transform-practice {
+        margin-top: 75px;
+        justify-content: center;
+        display: flex;
+      }
+
+      #main {
+        justify-content: center;
+        display: flex;
+        gap: 40px;
+        align-items: center;
+      }
+
+      img {
+        width: 250px;
+        height: auto;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div id="header-div">
+        <h1>Transfrom Practice</h1>
+        <p style="text-align: center">
+          This website is for me to practice the CSS property transform.
+        </p>
+      </div>
+    </header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="internal-css.html">Internal CSS</a></li>
+        <li><a href="external-css.html">External CSS</a></li>
+        <li><a href="testing-cascading.html">Testing Cascading</a></li>
+        <li><a href="div-and-span.html">Divs and Spans</a></li>
+        <li><a href="classes-and-ids.html"> Classes and IDs</a></li>
+        <li><a href="backgrounds-and-text.html">Backgrounds and Text</a></li>
+        <li><a href="gradients-practice.html">Gradients</a></li>
+        <li><a href="transforms.html">Transforms</a></li>
+      </ul>
+    </nav>
+    <main id="main">
+      <img src="images/antsuperdupertuff1.jpeg" alt="Anthony Edwards picture" />
+      <div id="transform-practice">
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <p>Antman</p>
+              <p>Batman</p>
+              <p>Superman</p>
+            </div>
+            <div class="flip-card-back">Wolves in 5</div>
+          </div>
+        </div>
+      </div>
+      <img src="images/image2.jpg" alt="Anthony Edwards picture 2" />
+    </main>
+  </body>
+</html>

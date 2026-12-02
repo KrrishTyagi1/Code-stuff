@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Top 5 NBA-Form</title>
+    <style>
+      .hide-radio {
+        display: none;
+      }
+      .btn {
+        display: inline-block;
+        padding: 6px 10px;
+        margin: 6px 6px 12px 0;
+        background: #007185;
+        color: #fff;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      .hide-radio:checked label {
+        background: #00494f;
+      }
+      .panel {
+        display: none;
+        margin-top: 8px;
+      }
+      #mode-signup:checked ~ #signup {
+        display: block;
+      }
+      #mode-login:checked ~ #login {
+        display: block;
+      }
+      .outline {
+        border-color: #00494f;
+        border-width: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Top 5 NBA all time players Form</h1>
+    </header>
+    <!--
+      The form tag creates an area for user input.
+
+      Necessary attributes include:
+      method, which defines how data that is put into the form
+      is handled.
+      There are two possible values:
+      get, which displays all input at the end of the web address.
+      (NOTE: NOT GOOD FOR PRIVATE INFORMATION!!!)
+      post, which handles all input by sending it to a back-end
+      program.
+      id, which gives the form an identifying name different from
+      other forms.
+    -->
+    <form id="Rate-my-website" method="post">
+      <!-- 
+          The fieldset tag groups related elements in a form.
+          Necessary attributes include:
+          form, which links the fieldset to the ID of the form it
+          belongs to.
+        -->
+      <fieldset form="Rate-my-website" class="outline">
+        <!-- 
+            The legend tag gives a title to the group of related inputs. 
+          -->
+        <legend>Contact Information</legend>
+        <!-- 
+            The label tag is used to explain what input is expected
+            from the input that immediately follows or is right before
+            the label.
+            Important attributes include:
+            for, which links to the ID of the input the label is for.
+          -->
+        <label for="first-name"> First Name: </label>
+        <!--
+            The input tag creates the actual element that users will
+            type their information into.
+            Necessary attributes include:
+            type, which states what type of input it is
+            Examples: text, tel, password, email, button, checkbox, etc.
+            id, which gives the input an identifying name different from
+            other inputs.
+            name, which gives a variable for how to store this information
+            in the search bar or on the back-end.
+            Important attributes include:
+            required, which forces a user to have to enter input in the
+            input.
+          -->
+        <input type="text" id="first-name" name="fname" required />
+        <br />
+        <br />
+        <label for="last-name">Last Name:</label>
+        <input type="text" id="last-name" name="lname" required />
+        <br />
+        <br />
+        <label for email>Email:</label>
+        <input type="email" id="email" name="email" />
+      </fieldset>
+      <br />
+      <br />
+      <br />
+      <fieldset form="Rate-my-website" class="outline">
+        <legend>Create An Account</legend>
+
+        <input
+          type="radio"
+          id="mode-signup"
+          name="mode"
+          class="hide-radio"
+          checked
+        />
+        <label for="mode-signup" class="btn">Sign up</label>
+
+        <input type="radio" id="mode-login" name="mode" class="hide-radio" />
+        <label for="mode-login" class="btn">Log in</label>
+
+        <section id="signup" class="panel">
+          <label for="signupemai">Signup Email<br /></label>
+          <input type="email" name="signup-email" required />
+          <br />
+          <label for="password">Password<br /></label>
+          <input type="password" name="signup-pass" required />
+          <br />
+          <label for="">Date of Birthday(Must Be 13 Or Older)</label>
+          <br />
+          <input type="date" id="Birthday" name="Birthday" min="2011-1-1" />
+          <br />
+          <br />
+          <input type="checkbox" id="yes-i-agree" name="yes" required />
+          <label for="termsandconditions"
+            >Yes I agree to the
+            <a href="http://127.0.0.1:5500/termsandcond.html"
+              >terms and conditons</a
+            ></label
+          >
+          <br />
+          <input type="checkbox" id="news" name="news" />
+          <label for="news-and-info"
+            >Yes I agree to recive news and promotions.</label
+          >
+          <br />
+          <br />
+          <button type="submit">Create account</button>
+        </section>
+
+        <section id="login" class="panel">
+          <label for="login-email"
+            >Login Email<br /><input type="email" name="login-email" required
+          /></label>
+          <br />
+          <label for="password"
+            >Password<br /><input type="password" name="login-pass" required
+          /></label>
+          <br />
+          <br />
+          <button type="submit">Log in</button>
+        </section>
+      </fieldset>
+      <br />
+      <br />
+      <br />
+      <fieldset for="rating" class="outline">
+        <legend>Rating of the lists</legend>
+        <label>Rate The list From 1-5</label>
+        <br />
+        <!--
+            For radio buttons, the name attribute must be the same
+            for all options in the same group. Otherwise, they will
+            not work properly.
+
+            The values must be different for each option so that
+            the data from the user can be properly taken in.
+          -->
+        <input
+          type="radio"
+          id="zero-to-one"
+          name="prog-exp"
+          value="0-1"
+          required
+        />
+        <label for="zero-to-one">0-1</label>
+
+        <br />
+
+        <input
+          type="radio"
+          id="two-to-four"
+          name="prog-exp"
+          value="2-4"
+          required
+        />
+        <label for="one">2-4</label>
+
+        <br />
+
+        <input type="radio" id="five-plus" name="prog-exp" value="5" required />
+        <label for="over">5</label>
+
+        <br />
+
+        <label for="fav-palyer"
+          >Choose Your Favourite Player From the Dropdown:</label
+        >
+
+        <br />
+
+        <!--
+              The select tag creates a dropdown menu input.
+              Necessary attributes include:
+              id, which gives the input an unique identifier inside the form.
+              name, which gives a variable for how to store this information.
+            -->
+        <select id="fav-palyer" name="player">
+          <!--
+              The option tag creates one of the options inside the
+              dropdown menu.
+              Necessary attributes include:
+              value, which gives an internal value that will be
+              sent to the back-end or displayed in the search
+              bar when this option is selected.
+            -->
+          <option value="Lebron James">Lebron James</option>
+          <option value="Michael Jordon">Michael Jordon</option>
+          <option value="Shaquille O'Neal">Shaquille O'Neal</option>
+          <option value="Kobe Bryant">Kobe Bryant</option>
+          <option value="Steph Curry">Steph Curry</option>
+        </select>
+      </fieldset>
+    </form>
+  </body>
+</html>

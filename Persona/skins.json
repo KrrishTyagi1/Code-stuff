@@ -1,0 +1,42 @@
+{
+  "skins": [
+    {
+      "localization_name": "Alex",
+      "geometry": "geometry.BeachPartySkinPack.ClassyBeachwear",
+      "texture": "Alex.png",
+      "cape": "Cape.png",
+      "type": "free"
+    },
+    {
+      "localization_name": "Zombie",
+      "geometry": "geometry.MiniGameMasters.WolfGlider",
+      "texture": "zombie.png",
+      "animations": {
+        "move.arms": "animation.player.move.arms.zombie"
+      },
+      "type": "free"
+    },
+    {
+      "localization_name": "Steve",
+      "geometry": "geometry.MiniGameMasters.WolfGlider",
+      "texture": "Steve.png",
+      "cape": "Cape.png",
+      "animations": {
+        "move.arms": "animation.player.move.arms.zombie"
+      },
+      "type": "free"
+    },
+    {
+      "localization_name": "Alex",
+      "geometry": "geometry.MiniGameMasters.WolfTumbler",
+      "texture": "Alex.png",
+      "cape": "Cape.png",
+      "animations": {
+        "move.arms": "animation.player.move.arms.zombie"
+      },
+      "type": "free"
+    }
+  ],
+  "serialize_name": "Standard",
+  "localization_name": "Standard"
+}

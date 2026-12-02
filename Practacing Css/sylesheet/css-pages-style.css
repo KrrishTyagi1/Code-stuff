@@ -1,0 +1,16 @@
+body {
+  background-color: #e0ffff;
+  color: #15223b;
+}
+h1 {
+  text-align: center;
+  font-size: 40px;
+}
+h2 {
+  color: darkmagenta;
+  background-color: khaki;
+  font-style: italic;
+}
+p {
+  font-size: 24px;
+}

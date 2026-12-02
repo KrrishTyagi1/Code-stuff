@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minecraft Fan Page</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li>
+            <a href="index.html" target="_blank">Main page</a>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <a href="forms.html" target="_blank">Take a Survey!</a>
+          </li>
+        </ul>
+      </nav>
+
+      <h1>Minecraft</h1>
+      <hr />
+      <h2>
+        A fan made website for the game Minecraft<b
+          >(NOTE THIS WEBSITE IS NOT RELATED TO MOJANG)</b
+        >
+      </h2>
+      <h3>Survey for Msinecraft</h3>
+    </header>
+    <main>
+      <form method="get" name="join-the-community" id="community">
+        <fieldset form="survey">
+          <legend>Contact Information</legend>
+          <label for="first-name">First Name (Ex. Josh)</label>
+          <input
+            type="text"
+            id="first-name"
+            name="fname"
+            placeholder="Josh"
+            required
+          />
+          <br />
+          <br />
+
+          <label for="Last-name">Last Name (Ex. Smith)</label>
+          <input
+            type="text"
+            id="last-name"
+            name="lname"
+            placeholder="Smith"
+            required
+          />
+          <br />
+          <br />
+
+          <label for="email-address"
+            >Email address (Ex.example@domain.com) Optional</label
+          >
+          <input
+            type="email"
+            id="email-address"
+            name="email"
+            placeholder="example@domain.com"
+          />
+        </fieldset>
+        <br />
+        <br />
+
+        <fieldset form="survey">
+          <legend>Minecraft Player survey</legend>
+
+          <fieldset form="survey">
+            <legend for="no-of-times-played">
+              How many times do u play minecraft in a week?
+            </legend>
+
+            <input
+              type="radio"
+              name="daysplayed"
+              id="1-time-a-week"
+              value="1"
+              required
+            />
+            <label for="1-time-a-week">1</label>
+            <br />
+
+            <input
+              type="radio"
+              name="daysplayed"
+              id="2-time-a-week"
+              value="2"
+              required
+            />
+            <label for="2-time-a-week">2</label>
+            <br />
+
+            <input
+              type="radio"
+              name="daysplayed"
+              id="3-time-a-week"
+              value="3"
+              required
+            />
+            <label for="3-time-a-week">3</label>
+            <br />
+
+            <input
+              type="radio"
+              name="daysplayed"
+              id="4-time-a-week"
+              value="4"
+              required
+            />
+            <label for="4-time-a-week">4</label>
+            <br />
+
+            <input
+              type="radio"
+              name="daysplayed"
+              id="5-time-a-week"
+              value="5"
+              required
+            />
+            <label for="5-time-a-week">5</label>
+            <br />
+
+            <input
+              type="radio"
+              name="daysplayed"
+              id="6-time-a-week"
+              value="6"
+              required
+            />
+            <label for="6-time-a-week">6</label>
+            <br />
+
+            <input
+              type="radio"
+              name="daysplayed"
+              id="7-time-a-week"
+              value="7"
+              required
+            />
+            <label for="7-time-a-week">7</label>
+            <br />
+          </fieldset>
+          <br />
+          <fieldset>
+            <legend for="favcolor">
+              What's your favourite color in minecraft?
+            </legend>
+
+            <input type="color" id="favcolor" name="favcolor" required />
+          </fieldset>
+        </fieldset>
+        <br />
+        <br />
+
+        <fieldset for="survey">
+          <legend for="submit/reset">Submit/Reset Form</legend>
+          <!--
+            The submit button sends all your data to the server, but it doesn't do 
+            that in our web pages since we don't have a backend.           
+          -->
+          <input type="submit" />
+          <br />
+          <br />
+          <!--  
+            The reset type tells the browser that this input type will reset all the
+            values of every input in the form back to deafault.
+          -->
+          <input type="reset" />
+        </fieldset>
+      </form>
+    </main>
+    <footer>
+      <p>
+        © 2026 Minecraft Fan Page | Not affiliated with Mojang | Made for a
+        school project | Made by Krrish Tyagi
+      </p>
+    </footer>
+  </body>
+</html>

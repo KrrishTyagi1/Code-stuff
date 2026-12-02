@@ -1,0 +1,228 @@
+<!-- DOCTYPE defines this file as an HTML file. -->
+<!DOCTYPE html>
+<!-- 
+  The html tag is the tag that holds all content and metadata about the website.
+
+  If you have more than one <html> tag, you are doing something wrong.
+
+  lang has to be defined and is the language your website is written in.
+-->
+<html lang="en">
+  <!-- 
+    The head is the next tag immediately after the html tag.
+    It is in charge of holding metadata about the website, the title that
+    will be displayed in the tab of the web browser, favicon, and internal and 
+    external CSS styling (more on CSS later).
+
+    If you have more than <head> tag, you are also doing something wrong.
+  -->
+  <head>
+    <!-- 
+      This first meta tag talks about the encoding used to display
+      characters on the website (i.e., UTF-8).
+
+      This needs to be in the head. If you do not have it, you are wrong.
+    -->
+    <meta charset="UTF-8" />
+    <!-- 
+      The second meta tag talks about the viewport (a.k.a. the window that the
+      user is viewing the website in).
+
+      This tag deals with how the website resizes when the window changes in size.
+
+      This needs to be in the head. If you do not have it, you are wrong.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+      NOTE: This commented line of code is how you add a favicon to your website.
+
+      This is outside the scope of this class (i.e., you do not need to know how to
+      do this.)
+    -->
+    <!-- <link rel="icon" type="image/x-icon" href="/images/re4-remake-fav.png" /> -->
+
+    <!-- 
+      The title tag is the text that displays in the tab of a web browser.
+
+      This should be included and should be descriptive of what the website is
+      displaying.
+
+      The default text is Document. DO NOT FORGET TO CHANGE THAT TEXT!
+      Try to change this text as the very first thing you do in your website.
+    -->
+    <title>Home | RE4 Remake Fan Website</title>
+    <!-- 
+    Make sure to remember to close your head tag.
+    
+    REMEMBER: None of the content you actually want displayed on your website
+    should EVER go in the head. It all goes in the body!
+  --></head>
+  <!-- 
+    The body tag immediately follows the head tag. It holds all the content
+    that you want displayed on your website.
+
+    There should only ever be one body tag! If you add another body tag, 
+    you are wrong!
+  -->
+  <body>
+    <ul>
+      <li>
+        <a href="index.html">Home</a>
+      </li>
+      <li>
+        <a href="characters.html">Characters</a>
+      </li>
+      <li>
+        <a href="#">Plot</a>
+      </li>
+      <li>
+        <a href="trailers-and-gameplay.html">Trailers & Gameplay</a>
+      </li>
+      <li>
+        <a href="game-survey.html">Survey About the Game</a>
+      </li>
+    </ul>
+    <!--
+      h1 is the main heading of a website. It is the largest type of heading.
+
+      There are six layers of headings (i.e., <h1>, <h2>, ..., <h5>, <h6>).
+
+      When you decide which heading you are using, you should think about
+      what level of content is that heading in:
+      - There should only ever be one h1 on your web page as it is the main heading.
+      - Depending on how you structure your website, you may have only one h2 or you
+        may have several.
+          - If you want to use a subheading for your main heading, you will only have
+            one h2 tag.
+          - If your h2 tag serves more as a heading for a section of content, you will
+            use h2 as the heading for each new section of content.
+    -->
+    <h1>Resident Evil 4 Remake &#x1F620;</h1>
+    <h2>A Fan Website for the Video Game, Resident Evil 4 Remake</h2>
+
+    <h3>Introduction</h3>
+    <!--
+      The p tag is for paragraphs OR sentences of information that are not
+      headings.
+    -->
+    <p>This is a fan website for the video game, Resident Evil 4 Remake.</p>
+    <p>
+      Released by Capcom in 2023, the video game follows the story of Leon
+      Kennedy as he attempts to save the kidnapped daughter of the President of
+      the United States, Ashley Graham.
+    </p>
+    <h4>Who is Capcom?</h4>
+    <p>
+      "Capcom Co., Ltd. (Japanese: 株式会社カプコン, Hepburn: Kabushiki-gaisha
+      Kapukon) is a Japanese video game company. It has created a number of
+      critically acclaimed and multi-million-selling game franchises, with its
+      most commercially successful being Resident Evil, Monster Hunter, Street
+      Fighter, Mega Man, Devil May Cry, Onimusha, Dead Rising, Dragon's Dogma,
+      Ace Attorney, and Marvel vs. Capcom. Established in 1979, it has become an
+      international enterprise with subsidiaries in East Asia (Hong Kong),
+      Europe (London, England), and North America (San Francisco, California)."
+      -&nbsp;
+      <a href="https://en.wikipedia.org/wiki/Capcom" target="_blank">
+        Capcom Wikipedia Page
+      </a>
+    </p>
+    <h5>Location of Capcom Headquarters, Japan</h5>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d132268.14268457016!2d135.40643361912336!3d34.68839437561037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e72734200221%3A0x51d17a0547560ef!2sCapcom%20Osaka%20Head%20Office!5e0!3m2!1sen!2sca!4v1764364019854!5m2!1sen!2sca"
+      title="A Google Maps view of Capcom Osaka Headquarters in Japan."
+      width="600"
+      height="450"
+      style="border: 0"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    >
+      Your web browser does not support IFrames.
+    </iframe>
+    <!-- 
+      This is an h4 because it is a subheading of the Introduction heading and
+      is part of the same section of information.
+    -->
+    <h4>Location</h4>
+    <p>
+      The story is set in a fictional area of rural Spain where a mysterious
+      cult has begun to convert the people who live in the area into something
+      other than human.
+    </p>
+    <!-- 
+      This is also an h4 because it is still a subheading of the Introduction
+      heading, but is unrelated to the information about Location.
+    -->
+    <h4>Why is it a Remake?</h4>
+    <p>
+      Resident Evil 4 Remake is, at the time of writing, the most recent game in
+      the Resident Evil series to receive the "remake" treatment with improved
+      visuals, graphics, and gameplay based off the original Resident Evil 4
+      game, which was released in 2005.
+    </p>
+    <h5>Resident Evil Release Dates</h5>
+    <table>
+      <tr>
+        <th>
+          &#160;&#160;&#160;&#160;&#160;Name of Game in
+          Series&#160;&#160;&#160;&#160;&#160;
+        </th>
+        <th>
+          &#160;&#160;&#160;&#160;&#160;Release
+          Year&#160;&#160;&#160;&#160;&#160;
+        </th>
+        <th>
+          &#160;&#160;&#160;&#160;&#160;Platforms on
+          Release&#160;&#160;&#160;&#160;&#160;
+        </th>
+      </tr>
+      <tr>
+        <td>Resident Evil</td>
+        <td>1996</td>
+        <td>
+          <ul>
+            <li>Playstation</li>
+            <li>Sega Saturn</li>
+            <li>Windows</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td>Resident Evil 2</td>
+        <td>1998</td>
+        <td>
+          <ul>
+            <li>Playstation</li>
+            <li>Nintendo 64</li>
+            <li>Dreamcast</li>
+            <li>Windows</li>
+          </ul>
+        </td>
+      </tr>
+    </table>
+
+    <!-- 
+      This is an h3 because it is the start of a new section unrelated to the
+      Introduction section.
+    -->
+    <h3>Sources</h3>
+    <!-- 
+      The a tag allows us to link to other web pages (i.e., other web files).
+
+      href is the attribute used to state which web page you are linking to.
+
+      target allows you to choose where the link opens. When we use _blank,
+      it opens in a new tab on the web browser. This is a common thing to do
+      when you are linking to an external website (i.e., a website that you
+      do not own and is not part of your actual website).
+    -->
+    <a
+      href="https://en.wikipedia.org/wiki/Resident_Evil_4_(2023_video_game)"
+      target="_blank"
+    >
+      Link to Wikipedia article on Resident Evil 4 (2023 video game)
+    </a>
+
+    <p>&#169; 2025 | Scott Hardman</p>
+  </body>
+</html>

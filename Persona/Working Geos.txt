@@ -1,0 +1,172 @@
+Working Geometries for The Hive
+
+All geos are slim (3px arms) unless stated otherwise 
+
+All cosmetics are optional - for the short one, you don't have to add ears, you can just make it short (example)
+
+NOT ALL COSMETICS WORK ON HIVE - I HAVEN'T TESTED ALL OF THEM - lmk if there are any that don't, I'll remove them (most will work)
+
+
+geometry.MashUpHalloween.ArrowheadCostume - Arrow through head
+
+geometry.MashUpHalloween.KnifeheadCostume - Knife through head (Wide, 4px arms)
+
+geometry.ChineseMythology.DragonMotherGoddessLongmu - Horns
+
+geometry.BeachPartySkinPack.ClassyBeachwear - Hat
+
+geometry.StarWarsSequelSkinPack.TallieLintraTlj - Headphones
+
+geometry.NorseMythology.Sol - Weird circle with leaf inside, behind head
+
+geometry.NorseMythology.Ratatoskr - Short, ears and tail
+
+geometry.MiniGameHeroes.MiniGameHeroesCatGlider - Cat flying off head
+
+geometry.MiniGameMasters.WolfTumbler - Ears
+
+geometry.ChineseMythology.SouthernSymbolVermillionBird - Three crosses behind back, things beside head, and optional cig or candy cane
+
+geometry.StevenUniverse.Aquamarine - Very short, huge rectangle behind back
+
+geometry.PawsAndClaws.tuxedocat - Top hat, ears
+
+geometry.ChineseMythology.PrincessIronFan - Huge rectangle on head for pixel art (axe head, frog, etc.)
+
+geometry.BeachPartySkinPack.LobsterMan - Guns, claws, or pincers on end of arms
+
+geometry.humanoid.customSlim - No cosmetics, used just for cape
+
+geometry.MashUpHalloween.AlexAnatomy - Half skeleton
+
+geometry.NorseMythology.Skadi - Tall, antler like cosmetics
+
+geometry.JourneyToTheWest.lady_earth_flow - Cat-like ears
+
+geometry.HolidaySkinPack2015.Tomte - Gnome.
+
+geometry.JourneyToTheWest.baigujing_slim - Box above head
+
+geometry.ChineseMythology.Guanyin - Halo
+
+geometry.GreekMythology.Siren - Wings behind back
+
+geometry.MashupAdventureTime.HuntressWizard - Huge ears
+
+geometry.MashupAdventureTime.EmeraldPrincess - Burger on head
+
+geometry.FestiveMashup.Blitzen - Reindeer antlers
+
+geometry.EgyptianMythology.Maat - Blades on back of hand
+
+geometry.SuperCuteTexturePack.Unicornsuit - Unicorn?
+
+geometry.StevenUniverse.WhiteDiamond - Tall, rectangle around head for pixel art
+
+geometry.StevenUniverse.Peridot - Very short, rectangles around head
+
+geometry.MarvelSpiderMan.MarvelSpiderManDoctorOctopus - Four tentacles coming from back, going forward (Wide, 4px arms)
+
+geometry.MarvelSpiderMan.MarvelSpiderManIronSpider - DocOc but with three arms (Wide, 4px arms)
+
+geometry.ChineseMythology.SnakeCelestialGoddessNuwa - Snake on head
+
+geometry.MiniGameMasters.BlazeTumbler - Vertical poles on sides of head
+
+geometry.ToyStoryMash-Up.Woody - Tall, hat
+
+geometry.MarioBrothers.Lemmy - As short as you can get, but it only has one layer
+
+
+
+
+
+
+ANIMATIONS:
+
+      "animations": {
+        "move.arms": "animation.player.move.arms.zombie"
+      },
+	(zombie arms)
+
+
+      "animations": {
+        "move.arms": "animation.player.move.arms.statue_of_liberty"
+      },
+	(arm up)
+
+
+      "animations": {
+        "move.arms": "animation.player.move.arms.stationary",
+        "move.legs": "animation.player.move.legs.stationary"
+      },
+	(arms and legs don't move)
+
+
+      "animations": {
+        "move.legs": "animation.player.move.legs.stationary"
+      },
+	(legs don't move)
+
+
+      "animations": {
+        "move.arms": "animation.player.move.arms.stationary",
+      },
+	(arms don't move)
+
+
+      "animations": {
+        "move.arms": "animation.player.move.arms.single",
+        "move.legs": "animation.player.move.legs.single"
+      },
+	(arms and legs move together, good for fish themes)
+
+
+      "animations": {
+        "move.legs": "animation.player.move.legs.single"
+      },
+	(legs move together)
+
+
+      "animations": {
+        "move.arms": "animation.player.move.arms.single",
+      },
+	(arms move together)
+
+
+
+INSERT ANIMATIONS LIKE THIS:
+
+    {  
+      "localization_name": "horn3",
+      "geometry": "geometry.ChineseMythology.PrincessIronFan",
+      "texture": "skin3.png",
+      "cape": "skin3cape.png",
+      "type": "free"
+    },
+	(before)
+
+
+    {  
+      "localization_name": "horn3",
+      "geometry": "geometry.ChineseMythology.PrincessIronFan",
+      "texture": "skin3.png",
+      "cape": "skin3cape.png",
+      "animations": {
+        "move.arms": "animation.player.move.arms.zombie"
+      },
+      "type": "free"
+    },
+	(after)
+
+
+MAKES ARMOR NOT SHOW - only works in own worlds
+
+    {
+      "localization_name": "a1",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "a1.png",
+      "cape": "1c.png",
+      "enable_attachables": false,  <------------
+      "type": "free"
+     },

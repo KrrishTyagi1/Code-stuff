@@ -1,0 +1,164 @@
+/*
+  I chose a blue and white colour scheme for my website. Blue represents trust,
+  calmness, and reliability, which fits the purpose of an informational website
+  about Treaty 3. White was used as a neutral colour to create a clean and simple
+  design, making the content easier to read and allowing important elements to stand out.
+
+  I used a light theme because my website contains a lot of text and information
+  that users need to read clearly. A light background improves readability and
+  reduces eye strain when viewing large amounts of content.
+
+  I used blue as my primary colour to highlight important elements such as headings,
+  and lighter blue tones as secondary colours for less important elements like navigation.
+
+  I chose a default serif-style font because it gives the website a more traditional,
+  trustworthy, and established appearance, which matches the historical and educational
+  purpose of the content.
+
+  I used a monochromatic colour scheme by using different shades of blue as my primary and 
+  secondary colours. This creates a consistent and visually appealing design while having a 
+  clean and mordern look.
+*/
+
+/* Reset all elements on the web page by removing default spacing and ensuring consistent sizing */
+* {
+  margin: 0; /* Removes spacing around elements */
+  padding: 0; /* Removes spacing inside elements */
+  box-sizing: border-box; /* Includes padding and border in width and height */
+  line-height: 140%; /* Sets a consistent base line spacing for all text */
+}
+
+/* Sets the base font size so that 1rem = 10px for easier scaling */
+html {
+  font-size: 62.5%;
+}
+
+/* Styles the page body by setting background, text color, spacing, and improving readability */
+body {
+  margin: 0; /* Removes default spacing around body */
+  background-color: #f2f2f2; /* Sets page background */
+  color: #111827; /* Sets text color */
+  line-height: 1.7; /* Sets spacing between lines */
+  font-size: 1.8rem; /* Ensures readable base font size */
+  word-spacing: normal; /* Controls spacing between words */
+  letter-spacing: 0.01rem; /* Slightly increases spacing between letters for readability */
+}
+
+/* Styles the header with a gradient background, centered text, and spacing */
+header {
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e3a8a
+  ); /* Creates a diagonal gradient background */
+  color: white; /* Sets header text color */
+  padding: 80px 20px; /* Adds space inside header */
+  text-align: center; /* Centers header content */
+}
+
+/* Styles the main heading to be large and visually important */
+header h1 {
+  font-size: 3.2rem; /* Sets heading size */
+  margin-bottom: 10px; /* Adds space below heading */
+}
+
+/* Styles the subheading with controlled width and readable size */
+header h2 {
+  max-width: 700px; /* Limits the paragraph width */
+  margin: auto; /* Centers paragraph */
+  font-size: 1.6rem; /* Sets paragraph text size */
+}
+
+/* Styles the navigation bar and keeps it fixed at the top when scrolling */
+nav {
+  background: #020617; /* Sets the nav background color */
+  position: sticky; /* Keeps the nav at top when scrolling */
+  top: 0; /* Sticks it to the very top */
+  z-index: 1000; /* Keeps the nav above other elements */
+}
+
+/* Styles the navigation list as a horizontal menu */
+nav ul {
+  list-style: none; /* Removes bullet points */
+  display: flex; /* Aligns list items horizontally */
+  justify-content: center; /* Centers nav items */
+  gap: 40px; /* Adds space between items */
+  padding: 18px; /* Adds padding inside list */
+}
+
+/* Styles navigation links to be readable and clean */
+nav a {
+  color: #e5e7eb; /* Sets the link color */
+  font-weight: 600; /* Makes the text bolder */
+  font-size: 1.6rem; /* Sets font size */
+  text-decoration: none; /* Removes text decoration */
+  margin: 5px; /* Adds spacing around the links */
+}
+
+/* Adds interaction feedback when hovering over navigation links */
+nav a:hover {
+  color: #60a5fa; /* Changes the link color when hovered */
+  text-decoration: underline; /* Adds underline on hover */
+}
+
+/* Styles the main content area by centering it and limiting width */
+main {
+  max-width: 1100px; /* Limits the content width */
+  margin: 80px auto; /* Centers content with top spacing */
+  padding: 0 25px; /* Adds side padding */
+}
+
+/* Styles each section as a card with spacing, rounded corners, and shadow */
+section {
+  background: white; /* Sets section background color */
+  padding: 45px; /* Adds internal spacing */
+  margin-bottom: 80px; /* Adds space below the section */
+  border-radius: 14px; /* Rounds the corners */
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.1); /* Adds shadow effect */
+  text-align: center; /* Centers the text */
+}
+
+/* Styles section headings to stand out using size and color */
+section h2 {
+  font-size: 2.2rem; /* Sets the heading size */
+  margin-bottom: 20px; /* Adds space below the heading */
+  color: #1e40af; /* Sets the heading color */
+}
+
+/* Styles paragraph text for readability and spacing */
+section p {
+  margin-bottom: 16px; /* Adds space below paragraph */
+  font-size: 1.6rem; /* Sets paragraph text size */
+}
+
+/* Styles the footer with a dark background and centered text */
+footer {
+  background: #020617; /* Sets the footer background color */
+  color: #cbd5e1; /* Sets the footer text color */
+  padding: 50px 20px; /* Adds spacing inside the footer */
+  text-align: center; /* Centers the footer text */
+}
+
+/* Styles footer text to match overall readability */
+footer p {
+  font-size: 1.6rem; /* Sets footer text size */
+}
+
+/* Creates a responsive grid layout that adjusts columns based on screen size */
+#grid {
+  display: grid; /* Enables a grid layout */
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(260px, 300px)
+  ); /* Creates flexible columns that resize automatically */
+  gap: 25px; /* Adds space between grid items */
+  margin-top: 25px; /* Adds spacing above the grid */
+}
+
+/* Styles individual cards with background, spacing, rounded corners, and a highlight border */
+.card {
+  background: #f8fafc; /* Sets card background color */
+  padding: 25px; /* Adds space inside the card */
+  border-radius: 15px; /* Rounds the cards corners */
+  border-left: 5px solid #2563eb; /* Adds a colored border for emphasis */
+}

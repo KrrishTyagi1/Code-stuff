@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=-, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body></body>
+</html>
+<nav>
+  <div class="nav-left">
+    <div class="nav-logo">
+      <img
+        src="https://media.geeksforgeeks.org/wp-content/uploads/20240326183545/amazon.png"
+      />
+    </div>
+    <div class="location">
+      <p class="top-text">Deliver to</p>
+      <div class="location-icon">
+        <i class="fa-solid fa-location-dot"></i>
+        <p class="bottom-text">India</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav-center">
+    <select class="search-dropdown">
+      <option>All</option>
+      <option>All Departments</option>
+      <option>Arts & Crafts</option>
+    </select>
+    <input type="text" placeholder="Search Amazon" class="search-box" />
+    <div class="search-icon">
+      <i class="fa-solid fa-magnifying-glass" style="color: #28416c"> </i>
+    </div>
+  </div>
+
+  <div class="nav-right">
+    <div class="language-option">
+      <div class="flag">
+        <i class="fa-regular fa-flag"></i>
+      </div>
+      <select class="select-language">
+        <option value="lan">EN</option>
+        <option value="lan">ES</option>
+        <option value="lan">AR</option>
+      </select>
+    </div>
+
+    <div class="account-option">
+      <p class="top-text">Hello, sign in</p>
+      <select class="select-account">
+        <option value="Account">Account & Lists</option>
+        <option value="Account">Account & Lists</option>
+        <option value="Account">Account & Lists</option>
+      </select>
+    </div>
+
+    <div class="order-option">
+      <p class="top-text">Returns</p>
+      <p class="bottom-text">& Orders</p>
+    </div>
+
+    <div class="cart-option">
+      <div class="cart-logo">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </div>
+      Cart
+    </div>
+  </div>
+</nav>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    height: 100vh;
+    font-family: Arial;
+  }
+
+  /* Header  */
+  nav {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    background-color: #0f1111;
+    color: white;
+  }
+
+  .nav-left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0.5rem;
+  }
+
+  .nav-logo img {
+    width: 100px;
+    padding: 0.5rem;
+  }
+
+  .nav-logo:hover {
+    outline: 1px solid white;
+  }
+
+  .location {
+    height: 100%;
+    font-size: 0.7rem;
+    padding: 0.5rem 1rem;
+  }
+
+  .location:hover {
+    outline: 1px solid white;
+  }
+
+  .location-icon {
+    display: flex;
+    align-items: center;
+  }
+
+  .nav-center {
+    height: 40px;
+    display: flex;
+    flex-grow: 1;
+    border-radius: 5px;
+    margin-left: 1rem;
+  }
+
+  .nav-center:hover {
+    outline: 2px solid rgb(232, 176, 73);
+  }
+
+  .search-dropdown {
+    width: 5rem;
+    font-size: 1rem;
+    background-color: rgb(210, 208, 208);
+    padding: 0.5rem;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+  }
+
+  .search-dropdown:focus {
+    outline: none;
+  }
+
+  .search-box {
+    font-size: 1rem;
+    flex-grow: 1;
+    padding: 0.5rem;
+  }
+
+  .search-box:focus {
+    outline: none;
+  }
+
+  .search-icon i {
+    height: 100%;
+    background-color: rgba(255, 203, 105, 0.849);
+    border-radius: 0 5px 5px 0;
+    padding: 0.7rem 0.5rem;
+    outline: none;
+  }
+
+  .nav-right {
+    display: flex;
+    align-items: center;
+    margin: 0 1rem;
+  }
+
+  .language-option {
+    display: flex;
+    padding: 0.5rem 0.5rem;
+  }
+
+  .language-option:hover {
+    outline: 1px solid white;
+  }
+
+  .flag {
+    width: 20px;
+  }
+
+  .select-language {
+    font-size: 0.7rem;
+    font-weight: bold;
+    color: white;
+    background: transparent;
+    border: none;
+  }
+
+  .select-language option {
+    color: black;
+  }
+
+  .account-option {
+    padding: 0.5rem 0.5rem;
+  }
+
+  .account-option:hover {
+    outline: 1px solid white;
+  }
+
+  .account-option .top-text {
+    font-size: 0.5rem;
+    margin-left: 5px;
+  }
+
+  .select-account {
+    font-size: 0.7rem;
+    font-weight: bold;
+    background: transparent;
+    color: white;
+    border: none;
+  }
+
+  .order-option {
+    padding: 0.5rem 0.5rem;
+  }
+
+  .order-option:hover {
+    outline: 1px solid white;
+  }
+
+  .order-option .top-text {
+    font-size: 0.5rem;
+  }
+
+  .order-option .bottom-text {
+    font-size: 0.7rem;
+    font-weight: bold;
+  }
+
+  .cart-option {
+    display: flex;
+    align-items: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 0.5rem 0.5rem;
+  }
+
+  .cart-option:hover {
+    outline: 1px solid white;
+  }
+
+  .cart-logo i {
+    width: 20px;
+  }
+
+  .nav-options {
+    height: 42px;
+    display: flex;
+    align-items: center;
+    background-color: #222f3d;
+    color: white;
+    justify-content: start;
+  }
+
+  .nav-options * {
+    cursor: pointer;
+  }
+
+  .all-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.5rem;
+    margin-left: 2rem;
+  }
+
+  .all-logo:hover {
+    outline: 1px solid white;
+  }
+
+  .nav-options .options {
+    display: flex;
+  }
+
+  .nav-options .options p {
+    padding: 0.5rem;
+  }
+
+  .nav-options .options p:hover {
+    outline: 1px solid white;
+  }
+</style>

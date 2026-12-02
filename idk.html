@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Top 5 NBA - SignUp / Login</title>
+  <style>
+    .hide-radio { display:none; }
+    .btn { display:inline-block; padding:6px 10px; margin:6px 6px 12px 0; background:#007185; color:#fff; border-radius:4px; cursor:pointer; }
+    .hide-radio:checked + label { background:#00494f; }
+    .panel { display:none; margin-top:8px; }
+
+    /* show matching panel when radio checked (radios must be before panels) */
+    #mode-signup:checked ~ #signup { display:block; }
+    #mode-login:checked  ~ #login  { display:block; }
+  </style>
+</head>
+<body>
+  <h1>Top 5 NBA — Form</h1>
+
+  <form id="Rate-my-website" method="post">
+    <fieldset>
+      <legend>Contact</legend>
+      <label>First name<br><input type="text" name="fname"></label>
+      <label>Email<br><input type="email" name="email"></label>
+    </fieldset>
+
+    <fieldset style="margin-top:12px;">
+      <legend>Account</legend>
+
+      <!-- two options: Sign up / Log in -->
+      <input type="radio" id="mode-signup" name="mode" class="hide-radio" checked>
+      <label for="mode-signup" class="btn">Sign up</label>
+
+      <input type="radio" id="mode-login" name="mode" class="hide-radio">
+      <label for="mode-login" class="btn">Log in</label>
+
+      <!-- panels (no divs) -->
+      <section id="signup" class="panel">
+        <label>Signup Email<br><input type="email" name="signup-email" required></label>
+        <label>Password<br><input type="password" name="signup-pass" required></label>
+        <button type="submit">Create account</button>
+      </section>
+
+      <section id="login" class="panel">
+        <label>Login Email<br><input type="email" name="login-email" required></label>
+        <label>Password<br><input type="password" name="login-pass" required></label>
+        <button type="submit">Log in</button>
+      </section>
+    </fieldset>
+  </form>
+</body>
+</html>
